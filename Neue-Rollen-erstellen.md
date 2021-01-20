@@ -1,7 +1,3 @@
-# Neue Rollen erstellen
-
-
-
 Alle Rollen befinden sich im Hauptverzeichnis unter `public/assets/manual/roles.yaml`
 
 ## Eine einfache Rolle erstellen
