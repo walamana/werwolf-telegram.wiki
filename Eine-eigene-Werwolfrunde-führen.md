@@ -79,14 +79,14 @@ Folgende Punkte sollten aber vom Spielleiter jeden Tag im Spiel berücksichtigt 
 #### E) Vor Beginn und während der Nachtphase, nach der Abstimmung, z. Bsp. ab 20:00 Uhr
   1. Verkünden der Nachricht, wer durch die Abstimmung hingerichtet wird mit Bekanntgabe der Rolle des Toten
   2. Notieren der Entscheidungen der Sonderrollen und der Werwölfe
-    * töten die Werwölfe? (Wird das Opfer evtl. geschützt?)
-    * Was mach die Hexe (heilen, nichts, töten)
-    * Wen schützt der Wächter?
-    * Wessen Gesinnung will der Seher wissen? Beachte: Nur die GESINNUNG!
-    * Wessen Rolle/Gesinnung wollen die guten Geister wissen? (Beachte: Sie dürfen nicht jede Nacht raten oder erfragen!)
-    * Versenden der Nachrichten aus den Geistergruppen an die Zielpersonen (Böse Geister schicken Nachrichten an die Werwölfe)
-    * Hat der Prediger seine Schrift schon verfasst?
-    * Übernachtet die Dorfschlampe irgendwo? Wenn ja, bei wem? (Ist das ein Werwolf, stirbt sie! Übernachtet sie nirgendwo, erfriert sie!)
+  * töten die Werwölfe? (Wird das Opfer evtl. geschützt?)
+  * Was mach die Hexe (heilen, nichts, töten)
+  * Wen schützt der Wächter?
+  * Wessen Gesinnung will der Seher wissen? Beachte: Nur die GESINNUNG!
+  * Wessen Rolle/Gesinnung wollen die guten Geister wissen? (Beachte: Sie dürfen nicht jede Nacht raten oder erfragen!)
+  * Versenden der Nachrichten aus den Geistergruppen an die Zielpersonen (Böse Geister schicken Nachrichten an die Werwölfe)
+  * Hat der Prediger seine Schrift schon verfasst?
+  * Übernachtet die Dorfschlampe irgendwo? Wenn ja, bei wem? (Ist das ein Werwolf, stirbt sie! Übernachtet sie nirgendwo, erfriert sie!)
  
 Jede Spielleiterkombi findet seinen eigenen Leiterstil. Um so öfter man die Leitung übernimmt, um so leichter werden dann auch die Aufgaben. Die Checkliste oben soll einen Anhaltspunkt bieten, um möglichst reibungsfrei starten zu können. Das wichtigste ist aber: _Überblick behalten_
 
