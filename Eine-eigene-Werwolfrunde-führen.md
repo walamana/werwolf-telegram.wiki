@@ -62,7 +62,7 @@ Folgende Punkte sollten aber vom Spielleiter jeden Tag im Spiel berücksichtigt 
   * der Nacht verstorbene Bewohner (durch Werwolfangriff, durch Hexe, durch weißen Werwolf, ...) mit Bekanntgabe ihrer Rolle
   * Gesperrte Spieler unter Angabe der Dauer der Sperre (wegen Abwesenheit in Abstimmungen, Regelverstoß während Plädoyers, Beschwörer, ...)
   2. Veröffentlichung der Predigerschrift (sofern vorhanden)
-  3. Deaktiviren von Nachtgruppen (Werwolf-Gruppe)
+  3. Deaktivieren von Nachtgruppen (Werwolf-Gruppe)
   4. Hinzufügen von Toten zu Geistergruppen und Deaktivieren der Toten in der Dorfgruppe (Werwölfe zu bösen Geistern, andere zu guten Geistern)
   5. Deaktivieren von gesperrten Spielern in der Dorfgruppe 
 
