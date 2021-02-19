@@ -79,7 +79,7 @@ Folgende Punkte sollten aber vom Spielleiter jeden Tag im Spiel berücksichtigt 
 #### E) Vor Beginn und während der Nachtphase, nach der Abstimmung, z. Bsp. ab 20:00 Uhr
   1. Verkünden der Nachricht, wer durch die Abstimmung hingerichtet wird mit Bekanntgabe der Rolle des Toten
   2. Notieren der Entscheidungen der Sonderrollen und der Werwölfe
-  * töten die Werwölfe? (Wird das Opfer evtl. geschützt?)
+  * Wen töten die Werwölfe? (Wird das Opfer evtl. geschützt?)
   * Was mach die Hexe (heilen, nichts, töten)
   * Wen schützt der Wächter?
   * Wessen Gesinnung will der Seher wissen? Beachte: Nur die GESINNUNG!
