@@ -59,8 +59,8 @@ Folgende Punkte sollten aber vom Spielleiter jeden Tag im Spiel berücksichtigt 
 
 #### A) Vor Beginn der Tagphase, z. Bsp. um 09:00 Uhr
   1. Nachricht an die Dorfgruppe mit Informationen über:
-    * der Nacht verstorbene Bewohner (durch Werwolfangriff, durch Hexe, durch weißen Werwolf, ...) mit Bekanntgabe ihrer Rolle
-      * Gesperrte Spieler unter Angabe der Dauer der Sperre (wegen Abwesenheit in Abstimmungen, Regelverstoß während Plädoyers, Beschwörer, ...)
+  * der Nacht verstorbene Bewohner (durch Werwolfangriff, durch Hexe, durch weißen Werwolf, ...) mit Bekanntgabe ihrer Rolle
+  * Gesperrte Spieler unter Angabe der Dauer der Sperre (wegen Abwesenheit in Abstimmungen, Regelverstoß während Plädoyers, Beschwörer, ...)
   2. Veröffentlichung der Predigerschrift (sofern vorhanden)
   3. Deaktiviren von Nachtgruppen (Werwolf-Gruppe)
   4. Hinzufügen von Toten zu Geistergruppen und Deaktivieren der Toten in der Dorfgruppe (Werwölfe zu bösen Geistern, andere zu guten Geistern)
