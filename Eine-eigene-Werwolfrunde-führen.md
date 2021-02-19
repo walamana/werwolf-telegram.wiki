@@ -1,5 +1,3 @@
-# Eine eigene Werwolfrunde führen
-
 Diese Anleitung soll möglichst gut die Aufgaben der Spielleitung und die Vorbereitung auf das Spiel erklären.
 Werwolf online spielt sich am besten auf Telegram, da dieser viele praktische Funktionen wie Umfragen und Gruppenberechtigungen bietet. Prinzipell kann aber jeder andere Messenger verwendet werden (bestimmt auch Email, aber das ist dann doch sehr umständlich). Das Regelwerk und diese Anleitung geht aber davon aus, dass Telegram verwendet wird.
 
@@ -9,14 +7,14 @@ Werwolf online spielt sich am besten auf Telegram, da dieser viele praktische Fu
 4. [👾 Das Spiel leiten](https://github.com/walamana/werwolf-telegram/wiki/Eine-eigene-Werwolfrunde-f%C3%BChren#-2-regelwerk-erstellen)
 5. [🎨 Spaß haben!](https://github.com/walamana/werwolf-telegram/wiki/Eine-eigene-Werwolfrunde-f%C3%BChren#-2-regelwerk-erstellen)
 
-## 🔍 1. Spielleiter finden
+# 🔍 1. Spielleiter finden
 
 Der Spielleiter (auch bekannt als Moderator) hat die Aufgabe, das Spiel zu koordinieren. Er teilt den Mitspielern ihre Rollen mit, informiert das Dorf über die Geschehenisse der Nacht, fügt Spieler in die Gruppen hinzu, und und und. 
 Vor allem in den ersten Spieltagen sollte der Spielleiter möglichst gut erreichbar sein und dementsprechend auch genügend Zeit haben. In der ersten Nacht werden meistens alle Rollen eine Fähigkeit einsetzen und dementsprechend viele Nachrichten senden. Im Laufe des Spiels werden immer weniger Spieler am Leben sein, und somit wird auch weniger Zeit benötigt.
 
 Für eine große Runde mit 20-30 Spielern empfiehlt es sich, zwei Spielleiter zu haben, die sich die Aufgaben teilen. Somit muss auch nicht jeder zu jeder Uhrzeit verfügbar sein.
 
-## 📔 2. Regelwerk erstellen
+# 📔 2. Regelwerk erstellen
 
 Vor Beginn des Spiels müssen die Spielleiter das Regelwerk vorbereiten. Hierfür kann dieses Projekt verwendet werden. Auf der Webseite können im Menü verschiedenste Einstellungen von Zeiten bis hin Rollen angepasst werden. Das generierte Regelwerk dient dann für die Spieler und für die Spielleitung als Orientierung.
 
@@ -52,7 +50,7 @@ Ist das Regelwerk komplett kann man es als Markdown Datei herunterladen (Markdow
 Um das Regelwerk als PDF zu exportieren, muss dies derzeit noch über das Druckmenü gemacht werden. Dazu geht man im Menü unter _Exportieren_  auf _Drucken_. Im Browser öffnet sich jetzt ein Fenster, in dem man als Zielgerät bzw. Drucker _Als PDF speichern_ o. Ä. auswählen kann. Dieses Regelwerk kann dann den Mitspielern geteilt werden.
 
 
-## 📝 3. Checklisten und Gruppen vorbereiten
+# 📝 3. Checklisten und Gruppen vorbereiten
 
 In einer Werwolfrunde kann man schnell mal den Überblick verlieren, wer noch am Leben ist und wer nicht. Am besten ist es, sich eine Tabelle zu erstellen, in der alle Spieler mit ihren Rollen aufgelistet sind. Auch ist es hilfreich Abhängigkeiten wie das Liebespaar oder das Vorbild des Doppelgängers zu notieren.
 Macht man zusammen mit einer anderen Person den Spielleiter, sollten am besten alle Geschehnisse der Nacht miteinander kommuniziert werden. Hier kann man z.B. eine Leitergruppe erstellen, in der man alle Geschehnnisse teilt. 
@@ -93,7 +91,7 @@ Folgende Punkte sollten aber vom Spielleiter jeden Tag im Spiel berücksichtigt 
 Jede Spielleiterkombi findet seinen eigenen Leiterstil. Um so öfter man die Leitung übernimmt, um so leichter werden dann auch die Aufgaben. Die Checkliste oben soll einen Anhaltspunkt bieten, um möglichst reibungsfrei starten zu können. Das wichtigste ist aber: _Überblick behalten_
 
 
-## 👾 4. Das Spiel leiten
+# 👾 4. Das Spiel leiten
 
 Der Spielleiter ist für das Moderieren des Spiels verantwortlich. Er kündigt die nächsten Phasen an (Tag / Nacht / Abstimmung / ...), regelt die Berechtigungen in den Gruppen, kommuniziert mit den Rollen, sendet die Umfragen für die Abstimmungen und klärt Unklarheiten im Regelwerk bzw. zwischen Spielern und Gruppen. 
 
@@ -104,7 +102,7 @@ Der Spielleiter ist für das Moderieren des Spiels verantwortlich. Er kündigt d
 
 Ein jeder Mensch macht Fehler, und so auch der Spielleiter. Es kann gut mal passieren, dass man Zeiten verpasst oder die Fähigkeiten der Rollen übersieht. Sollte ein Fehler passieren, sollte dieser klar kommuniziert werden und faire Entscheidungen getroffen werden, die das Spiel möglichst wenig extra beeinflussen.
 
-## 🎨 5. Spaß haben!
+# 🎨 5. Spaß haben!
 
 Auch wenn der Spielleiter viel zu tun hat, kann er sich auch Spaß erlauben. Sendet GIFs, seid kreativ und schreibt Texte, dreht Videos, in denen ihr die Ereignisse der Nacht verkündet, bearbeitet Nachrichtenartikel... Die Möglichkeiten sind grenzenlos! 
 
