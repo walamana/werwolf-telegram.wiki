@@ -30,13 +30,13 @@ Bei erfahrenen Spielern (und Spielleitern) kann man hingegen auch Rollen wie _di
 
 Damit das Spiel fair bleibt, sollten die Rollen gut aufgeteilt sein. Hierfür gibt es im Menü unter _5. Rollen in der Dorfgemeinschaft_ eine Tabelle mit verschiedensten Balancing-Werten
 
-- *Schwierigkeit:* Jeder Rolle wird ein Schwierigkeitswert bzw. Bewertung hinzugefügt. Dieser besagt, ob die Rolle eher den Werwölfen  (< 0) oder ob dem Dorf (> 0) hilft. 
+- **Schwierigkeit:** Jeder Rolle wird ein Schwierigkeitswert bzw. Bewertung hinzugefügt. Dieser besagt, ob die Rolle eher den Werwölfen  (< 0) oder ob dem Dorf (> 0) hilft. 
 Ein gut balanciertes Spiel sollte einen Schwierigkeitsgrad von ca. 0 haben. Werte drunter oder drüber machen es dem Dorf schwerer bzw. leichter. 
 
-- *Verteilung:* Es kann sein, dass es bei 20 Spielern mit 10 Werwölfen und 10 Guten Rollen zu einem ausgeglichenen Schwierigkeitsgrad kommt, dennoch aber viel zu viele Werwölfe im Spiel sind. 
+- **Verteilung:** Es kann sein, dass es bei 20 Spielern mit 10 Werwölfen und 10 Guten Rollen zu einem ausgeglichenen Schwierigkeitsgrad kommt, dennoch aber viel zu viele Werwölfe im Spiel sind. 
 Hier hilft der Verteilungswert: in einem fairen Spiel sollten auf einen Werwölf ca. 2.5 gutgesinnte Figuren kommen. Werte drunter oder drüber erschweren bzw. erleichtern es dem Dorf zu gewinnen.
 
-- *Eskalationsfaktor:* Einige Rollen können sich auf das Spiel "eskalativ" auswirken und es können in einer Nacht oder einem Tag mehr als eine Person sterben. Eine Bloody Mary kann z.B. zwei Werwöfe auf einmal in den Tod reißen, wodurch die Runde schnell vorbeigehen kann. Jede Rolle besitzt somit einen Eskalationsfaktor. Je größer dieser ist, um so eher kann die Rolle mehr als eine Person sonst umbringen.
+- **Eskalationsfaktor:** Einige Rollen können sich auf das Spiel "eskalativ" auswirken und es können in einer Nacht oder einem Tag mehr als eine Person sterben. Eine Bloody Mary kann z.B. zwei Werwöfe auf einmal in den Tod reißen, wodurch die Runde schnell vorbeigehen kann. Jede Rolle besitzt somit einen Eskalationsfaktor. Je größer dieser ist, um so eher kann die Rolle mehr als eine Person sonst umbringen.
 Um zu extreme Auswirkungen zu verhindern, sollte der Eskalationsfaktor nicht über 9 / 10 liegen.
 
 ### Spielgruppen
@@ -67,7 +67,7 @@ Folgende Punkte sollten aber vom Spielleiter jeden Tag im Spiel berücksichtigt 
   5. Deaktivieren von gesperrten Spielern in der Dorfgruppe 
 
 #### B) Während der Tagphase
-  1. Bekanntmachen von Ageklagten und ihren Anklägern durch angeheftete Nachricht
+  1. Bekanntmachen von Angeklagten und ihren Anklägern durch angeheftete Nachricht
   2. Beantworten von Fragen der Spieler, wenn erforderlich
 
 #### C) Vor Beginn der Abstimmung, z. Bsp. um 18:00 Uhr (Punkte 1 und 2 können zusammengefasst werden)
@@ -82,7 +82,7 @@ Folgende Punkte sollten aber vom Spielleiter jeden Tag im Spiel berücksichtigt 
     * Wen töten die Werwölfe? (Wird das Opfer evtl. geschützt?)
     * Was mach die Hexe (heilen, nichts, töten)
     * Wen schützt der Wächter?
-    * Wessen Gesinnung will der Seher wissen? Beachte: Nur die GESINNUNG!
+    * Wessen Gesinnung will der Seher wissen? Beachte: Je nach Einstellung, nur Gesinnung oder Rolle
     * Wessen Rolle/Gesinnung wollen die guten Geister wissen? (Beachte: Sie dürfen nicht jede Nacht raten oder erfragen!)
     * Versenden der Nachrichten aus den Geistergruppen an die Zielpersonen (Böse Geister schicken Nachrichten an die Werwölfe)
     * Hat der Prediger seine Schrift schon verfasst?
